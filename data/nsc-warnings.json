@@ -2,7 +2,7 @@
  "_meta": {
   "source": "המטה לביטחון לאומי – אזהרות מסע",
   "url": "https://www.gov.il/he/Departments/DynamicCollectors/travel-warnings-nsc",
-  "updated": "2026-12-27T10:58:36.148Z"
+  "updated": "2026-12-28T12:51:11.265Z"
  },
  "countries": {
   "MH": {
@@ -361,7 +361,7 @@
    "min": 2,
    "mixed": false,
    "label": "איום מזדמן",
-   "details": "להימנע מנסיעות שאינן חיוניות",
+   "details": "לנקוט באמצעי זהירות מוגברים",
    "url": "https://www.gov.il/he/pages/georgia1",
    "nameHe": "גאורגיה"
   },
@@ -1196,10 +1196,10 @@
    "nameHe": "סן מרינו"
   },
   "SN": {
-   "level": 3,
-   "min": 3,
+   "level": null,
+   "min": null,
    "mixed": false,
-   "label": "איום בינוני",
+   "label": "רמת איום משולבת",
    "details": "להימנע מנסיעות שאינן חיוניות",
    "url": "https://www.gov.il/he/pages/senegal1",
    "nameHe": "סנגל"
